@@ -1,244 +1,6 @@
 {
   "sent": [
     {
-      "source_key": "591:22430748",
-      "fingerprint": "37179755ca7e59205b79a5ac",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "永慶老王~大興路旁、福慶天地大4房~前後陽台、雙衛開窗",
-      "url": "https://rent.591.com.tw/22430748"
-    },
-    {
-      "source_key": "591:22431531",
-      "fingerprint": "01c9878f0b8e90f460619153",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "D🌼臨近士校🌼鄰近華勛🌼可補助🌼不需要家具可處理",
-      "url": "https://rent.591.com.tw/22431531"
-    },
-    {
-      "source_key": "591:22431286",
-      "fingerprint": "606157c3e6eff9fc8e3b42af",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "🏅小資首選/宋屋國小旁四房兩衛電梯/租補/全新傢俱",
-      "url": "https://rent.591.com.tw/22431286"
-    },
-    {
-      "source_key": "591:22432195",
-      "fingerprint": "6635b446d3b6397d8023a8c3",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "貓奴專屬四房可三租補家樂福捷運電梯大陽台",
-      "url": "https://rent.591.com.tw/22432195"
-    },
-    {
-      "source_key": "樂屋網:08f1ae36422707a",
-      "fingerprint": "7ffcc88abcc496cc49601314",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "[樂屋網] 桃園市中壢區元化路-整層出租海華國際會館大四房",
-      "url": "https://community.rakuya.com.tw/7638/rent/08f1ae36422707a"
-    },
-    {
-      "source_key": "信義房屋:C364199",
-      "fingerprint": "bcd63887d495983691b23bb0",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "國泰紐約廣場三房車位",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C364199"
-    },
-    {
-      "source_key": "信義房屋:C357988",
-      "fingerprint": "0a93cb84d98f7bc1ad3c7c76",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "♥八德高樓景觀三房車位♥",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C357988"
-    },
-    {
-      "source_key": "信義房屋:C355785",
-      "fingerprint": "cce62ad4f27d3a22c1151bcc",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "景觀春日路標準三房車位",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C355785"
-    },
-    {
-      "source_key": "永慶房屋:2431367",
-      "fingerprint": "d6fb6ac3be1c32ef48698b4e",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "正藝文特區未來G10、G11站旁挑高美別墅",
-      "url": "https://rent.yungching.com.tw/house/2431367"
-    },
-    {
-      "source_key": "永慶房屋:2428225",
-      "fingerprint": "9265d98ca52dcc664ca0549b",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "近G4.G5廣豐/大湳市場/大地坪邊間透天",
-      "url": "https://rent.yungching.com.tw/house/2428225"
-    },
-    {
-      "source_key": "永慶房屋:2426708",
-      "fingerprint": "4e62a7a01356fa75601c6829",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "藝文特區{藝樹年鑑}裝潢4房車",
-      "url": "https://rent.yungching.com.tw/house/2426708"
-    },
-    {
-      "source_key": "永慶房屋:2428327",
-      "fingerprint": "628b04e6be70c3eadeaefa74",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "桃園八德區新興路二層樓五房透天宅",
-      "url": "https://rent.yungching.com.tw/house/2428327"
-    },
-    {
-      "source_key": "永慶房屋:2428002",
-      "fingerprint": "9ff89ffc384d0559efb72f25",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "藝文特區綠線G11站旁竹城東京四房車",
-      "url": "https://rent.yungching.com.tw/house/2428002"
-    },
-    {
-      "source_key": "永慶房屋:2418127",
-      "fingerprint": "11d7cddcedf8afd7ed242aa2",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "昇捷臻品景觀樓中樓5房豪宅",
-      "url": "https://rent.yungching.com.tw/house/2418127"
-    },
-    {
-      "source_key": "永慶房屋:2416474",
-      "fingerprint": "5d51fddb46b4bd1e68e6a68e",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "青埔A19捷運城市之星青埔國中旁學區宅優質四房車",
-      "url": "https://rent.yungching.com.tw/house/2416474"
-    },
-    {
-      "source_key": "永慶房屋:2415719",
-      "fingerprint": "e8e3d8d2f3a767caca9f919c",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "甲桂林3+1房",
-      "url": "https://rent.yungching.com.tw/house/2415719"
-    },
-    {
-      "source_key": "永慶房屋:2411009",
-      "fingerprint": "271c0d02c751522b3a87090f",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "藝文G10捷運｜面圖書館極致採光5房車",
-      "url": "https://rent.yungching.com.tw/house/2411009"
-    },
-    {
-      "source_key": "永慶房屋:2406150",
-      "fingerprint": "547a509329e16ee37a681e78",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "近桃園青埔A19/大面寬/雙後院/孝親7房透天",
-      "url": "https://rent.yungching.com.tw/house/2406150"
-    },
-    {
-      "source_key": "永慶房屋:2399810",
-      "fingerprint": "eaea732359ec08e999fa2986",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "A19 透天 4-6 樓分租4房2衛浴可宿舍",
-      "url": "https://rent.yungching.com.tw/house/2399810"
-    },
-    {
-      "source_key": "永慶房屋:2417797",
-      "fingerprint": "8bea1d0a998ffa744c5076b0",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "廣豐二期【高樓層景觀～全配５房雙車位】出租",
-      "url": "https://rent.yungching.com.tw/house/2417797"
-    },
-    {
-      "source_key": "永慶房屋:2420151",
-      "fingerprint": "51497818ae8bd99463e6ae1a",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "A18蛋黃區國寶苑山河景觀3+1房車位",
-      "url": "https://rent.yungching.com.tw/house/2420151"
-    },
-    {
-      "source_key": "永慶房屋:2420852",
-      "fingerprint": "f1b5876616912c0487281ad9",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "中壢高中觀光夜市旁活巷3樓美透天",
-      "url": "https://rent.yungching.com.tw/house/2420852"
-    },
-    {
-      "source_key": "永慶房屋:2361186",
-      "fingerprint": "0cd12f75a9003b5736c427d4",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "天下大觀~舒適5房車",
-      "url": "https://rent.yungching.com.tw/house/2361186"
-    },
-    {
-      "source_key": "永慶房屋:2353339",
-      "fingerprint": "8c838bd9ff6f3e8fc97fa754",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "青埔高鐵A18國泰BOT旁全新金透天",
-      "url": "https://rent.yungching.com.tw/house/2353339"
-    },
-    {
-      "source_key": "永慶房屋:2399256",
-      "fingerprint": "987959e5536eebe715758d5e",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "桃園高鐵站國泰BOT旁全新面寬店金透店",
-      "url": "https://rent.yungching.com.tw/house/2399256"
-    },
-    {
-      "source_key": "永慶房屋:2384566",
-      "fingerprint": "7ec269ab199b3a74b31db0d5",
-      "sent_at": "2026-11-30T22:08:10.532215+08:00",
-      "title": "交流道旁大坪數一樓多元化使用住宅華廈",
-      "url": "https://rent.yungching.com.tw/house/2384566"
-    },
-    {
-      "source_key": "591:22433983",
-      "fingerprint": "11f0734c27fa261ab221e84b",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "☆治盛☆✨桃園溫馨4大房汽車✨近萬家福🛒＆桃園夜市🍽️",
-      "url": "https://rent.591.com.tw/22433983"
-    },
-    {
-      "source_key": "591:22433731",
-      "fingerprint": "e943af063921b533cad0b7a4",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "🥇國泰社區💗中山國小💗國家都會廣場4房車💗可租補",
-      "url": "https://rent.591.com.tw/22433731"
-    },
-    {
-      "source_key": "591:22433653",
-      "fingerprint": "8e3fc999b24cb48c8f1c803b",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "⭐藝文G10捷運|⭐面圖書館採光佳|⭐5房車",
-      "url": "https://rent.591.com.tw/22433653"
-    },
-    {
-      "source_key": "591:22433605",
-      "fingerprint": "c17f5ef8a46a42a4dc83920a",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "🔆中壢SOGO．A21🔆大坪數四房🔆採光佳",
-      "url": "https://rent.591.com.tw/22433605"
-    },
-    {
-      "source_key": "591:22433309",
-      "fingerprint": "65132afdb0133c4255ba598a",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "忠貞國小旁透天",
-      "url": "https://rent.591.com.tw/22433309"
-    },
-    {
-      "source_key": "591:22433579",
-      "fingerprint": "8f7fbf9661c9b042ff1866ce",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "🔆八德大湳稀有4房別墅🔆邊間大採光🔆前庭後院好規劃",
-      "url": "https://rent.591.com.tw/22433579"
-    },
-    {
-      "source_key": "樂屋網:0650fd364241738",
-      "fingerprint": "880e0b759504570e1d3dd9ba",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "[樂屋網] 桃園市八德區國豐二街-八德大湳稀有4房別墅/邊間大採光/前庭後院好規劃",
-      "url": "https://rent.rakuya.com.tw/item/0650fd364241738"
-    },
-    {
-      "source_key": "樂屋網:0d16c236424176b",
-      "fingerprint": "bd2bfea7e465972f84573cc5",
-      "sent_at": "2026-12-01T09:36:48.559425+08:00",
-      "title": "[樂屋網] 桃園市中壢區環北路-中壢SOGO．A21/大坪數四房/採光佳",
-      "url": "https://community.rakuya.com.tw/6174/rent/0d16c236424176b"
-    },
-    {
       "source_key": "591:22436327",
       "fingerprint": "073d5e046597015b4505c7dd",
       "sent_at": "2026-12-01T16:07:20.129792+08:00",
@@ -1966,6 +1728,230 @@
       "sent_at": "2026-12-02T22:07:12.005428+08:00",
       "title": "青埔特區高鐵站旁世界CBD四房3車",
       "url": "https://rent.yungching.com.tw/house/2431891"
+    },
+    {
+      "source_key": "591:22433983",
+      "fingerprint": "11f0734c27fa261ab221e84b",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "☆治盛☆✨桃園溫馨4大房汽車✨近萬家福🛒＆桃園夜市🍽️",
+      "url": "https://rent.591.com.tw/22433983"
+    },
+    {
+      "source_key": "591:22433731",
+      "fingerprint": "e943af063921b533cad0b7a4",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "🥇國泰社區💗中山國小💗國家都會廣場4房車💗可租補",
+      "url": "https://rent.591.com.tw/22433731"
+    },
+    {
+      "source_key": "591:22433653",
+      "fingerprint": "8e3fc999b24cb48c8f1c803b",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "⭐藝文G10捷運|⭐面圖書館採光佳|⭐5房車",
+      "url": "https://rent.591.com.tw/22433653"
+    },
+    {
+      "source_key": "591:22430748",
+      "fingerprint": "37179755ca7e59205b79a5ac",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "永慶老王~大興路旁、福慶天地大4房~前後陽台、雙衛開窗",
+      "url": "https://rent.591.com.tw/22430748"
+    },
+    {
+      "source_key": "591:22433605",
+      "fingerprint": "c17f5ef8a46a42a4dc83920a",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "🔆中壢SOGO．A21🔆大坪數四房🔆採光佳",
+      "url": "https://rent.591.com.tw/22433605"
+    },
+    {
+      "source_key": "591:22431531",
+      "fingerprint": "01c9878f0b8e90f460619153",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "D🌼臨近士校🌼鄰近華勛🌼可補助🌼不需要家具可處理",
+      "url": "https://rent.591.com.tw/22431531"
+    },
+    {
+      "source_key": "591:22433309",
+      "fingerprint": "65132afdb0133c4255ba598a",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "忠貞國小旁透天",
+      "url": "https://rent.591.com.tw/22433309"
+    },
+    {
+      "source_key": "591:22431286",
+      "fingerprint": "606157c3e6eff9fc8e3b42af",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "🏅小資首選/宋屋國小旁四房兩衛電梯/租補/全新傢俱",
+      "url": "https://rent.591.com.tw/22431286"
+    },
+    {
+      "source_key": "591:22433579",
+      "fingerprint": "8f7fbf9661c9b042ff1866ce",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "🔆八德大湳稀有4房別墅🔆邊間大採光🔆前庭後院好規劃",
+      "url": "https://rent.591.com.tw/22433579"
+    },
+    {
+      "source_key": "591:22432195",
+      "fingerprint": "6635b446d3b6397d8023a8c3",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "貓奴專屬四房可三租補家樂福捷運電梯大陽台",
+      "url": "https://rent.591.com.tw/22432195"
+    },
+    {
+      "source_key": "樂屋網:0d16c236424176b",
+      "fingerprint": "bd2bfea7e465972f84573cc5",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "[樂屋網] 桃園市中壢區環北路-中壢SOGO．A21/大坪數四房/採光佳",
+      "url": "https://community.rakuya.com.tw/6174/rent/0d16c236424176b"
+    },
+    {
+      "source_key": "樂屋網:08f1ae36422707a",
+      "fingerprint": "7ffcc88abcc496cc49601314",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "[樂屋網] 桃園市中壢區元化路-整層出租海華國際會館大四房",
+      "url": "https://community.rakuya.com.tw/7638/rent/08f1ae36422707a"
+    },
+    {
+      "source_key": "樂屋網:0650fd364241738",
+      "fingerprint": "880e0b759504570e1d3dd9ba",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "[樂屋網] 桃園市八德區國豐二街-八德大湳稀有4房別墅/邊間大採光/前庭後院好規劃",
+      "url": "https://rent.rakuya.com.tw/item/0650fd364241738"
+    },
+    {
+      "source_key": "信義房屋:C364199",
+      "fingerprint": "bcd63887d495983691b23bb0",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "國泰紐約廣場三房車位",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C364199"
+    },
+    {
+      "source_key": "信義房屋:C357988",
+      "fingerprint": "0a93cb84d98f7bc1ad3c7c76",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "♥八德高樓景觀三房車位♥",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C357988"
+    },
+    {
+      "source_key": "信義房屋:C355785",
+      "fingerprint": "cce62ad4f27d3a22c1151bcc",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "景觀春日路標準三房車位",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C355785"
+    },
+    {
+      "source_key": "永慶房屋:2431367",
+      "fingerprint": "81f7c0294639fecf83cc20a2",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "正藝文特區市中心未來G10G11站旁挑高透天店面",
+      "url": "https://rent.yungching.com.tw/house/2431367"
+    },
+    {
+      "source_key": "永慶房屋:2428225",
+      "fingerprint": "9265d98ca52dcc664ca0549b",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "近G4.G5廣豐/大湳市場/大地坪邊間透天",
+      "url": "https://rent.yungching.com.tw/house/2428225"
+    },
+    {
+      "source_key": "永慶房屋:2426708",
+      "fingerprint": "4e62a7a01356fa75601c6829",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "藝文特區{藝樹年鑑}裝潢4房車",
+      "url": "https://rent.yungching.com.tw/house/2426708"
+    },
+    {
+      "source_key": "永慶房屋:2428327",
+      "fingerprint": "628b04e6be70c3eadeaefa74",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "桃園八德區新興路二層樓五房透天宅",
+      "url": "https://rent.yungching.com.tw/house/2428327"
+    },
+    {
+      "source_key": "永慶房屋:2428002",
+      "fingerprint": "9ff89ffc384d0559efb72f25",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "藝文特區綠線G11站旁竹城東京四房車",
+      "url": "https://rent.yungching.com.tw/house/2428002"
+    },
+    {
+      "source_key": "永慶房屋:2418127",
+      "fingerprint": "11d7cddcedf8afd7ed242aa2",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "昇捷臻品景觀樓中樓5房豪宅",
+      "url": "https://rent.yungching.com.tw/house/2418127"
+    },
+    {
+      "source_key": "永慶房屋:2416474",
+      "fingerprint": "5d51fddb46b4bd1e68e6a68e",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "青埔A19捷運城市之星青埔國中旁學區宅優質四房車",
+      "url": "https://rent.yungching.com.tw/house/2416474"
+    },
+    {
+      "source_key": "永慶房屋:2415719",
+      "fingerprint": "e8e3d8d2f3a767caca9f919c",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "甲桂林3+1房",
+      "url": "https://rent.yungching.com.tw/house/2415719"
+    },
+    {
+      "source_key": "永慶房屋:2411009",
+      "fingerprint": "271c0d02c751522b3a87090f",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "藝文G10捷運｜面圖書館極致採光5房車",
+      "url": "https://rent.yungching.com.tw/house/2411009"
+    },
+    {
+      "source_key": "永慶房屋:2406150",
+      "fingerprint": "547a509329e16ee37a681e78",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "近桃園青埔A19/大面寬/雙後院/孝親7房透天",
+      "url": "https://rent.yungching.com.tw/house/2406150"
+    },
+    {
+      "source_key": "永慶房屋:2420151",
+      "fingerprint": "51497818ae8bd99463e6ae1a",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "A18蛋黃區國寶苑山河景觀3+1房車位",
+      "url": "https://rent.yungching.com.tw/house/2420151"
+    },
+    {
+      "source_key": "永慶房屋:2420852",
+      "fingerprint": "f1b5876616912c0487281ad9",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "中壢高中觀光夜市旁活巷3樓美透天",
+      "url": "https://rent.yungching.com.tw/house/2420852"
+    },
+    {
+      "source_key": "永慶房屋:2361186",
+      "fingerprint": "0cd12f75a9003b5736c427d4",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "天下大觀~舒適5房車",
+      "url": "https://rent.yungching.com.tw/house/2361186"
+    },
+    {
+      "source_key": "永慶房屋:2353339",
+      "fingerprint": "8c838bd9ff6f3e8fc97fa754",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "青埔高鐵A18國泰BOT旁全新金透天",
+      "url": "https://rent.yungching.com.tw/house/2353339"
+    },
+    {
+      "source_key": "永慶房屋:2399256",
+      "fingerprint": "987959e5536eebe715758d5e",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "桃園高鐵站國泰BOT旁全新面寬店金透店",
+      "url": "https://rent.yungching.com.tw/house/2399256"
+    },
+    {
+      "source_key": "永慶房屋:2384566",
+      "fingerprint": "7ec269ab199b3a74b31db0d5",
+      "sent_at": "2026-12-03T09:37:04.792949+08:00",
+      "title": "交流道旁大坪數一樓多元化使用住宅華廈",
+      "url": "https://rent.yungching.com.tw/house/2384566"
     }
   ],
   "prices": {
@@ -4043,7 +4029,7 @@
     "591:22412764": 23000,
     "591:22417298": 30500,
     "591:22416515": 55000,
-    "591:22415677": 36000,
+    "591:22415677": 30500,
     "591:22414900": 55000,
     "591:22415348": 36000,
     "591:22414784": 55000,
@@ -4135,7 +4121,8 @@
     "591:22446404": 25000,
     "591:21449594": 180000,
     "591:22445714": 20000,
-    "永慶房屋:2431891": 58000
+    "永慶房屋:2431891": 58000,
+    "591:22448283": 20000
   },
   "first_seen": {
     "591:21759598": "2026-08-10T22:06:27.370099+08:00",
@@ -6168,7 +6155,8 @@
     "591:22446404": "2026-12-02T22:07:12.005428+08:00",
     "591:21449594": "2026-12-02T22:07:12.005428+08:00",
     "591:22445714": "2026-12-02T22:07:12.005428+08:00",
-    "永慶房屋:2431891": "2026-12-02T22:07:12.005428+08:00"
+    "永慶房屋:2431891": "2026-12-02T22:07:12.005428+08:00",
+    "591:22448283": "2026-12-03T09:37:04.792949+08:00"
   },
   "social_sources": {
     "FB": {
