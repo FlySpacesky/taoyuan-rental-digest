@@ -1,15 +1,15 @@
 {
-  "edition_id": "2026-12-17-2200",
-  "edition_url": "https://flyspacesky.github.io/taoyuan-rental-digest/archive/2026-12-17-2200.html",
-  "generated_at": "2026-12-17T22:07:26.885354+08:00",
-  "accepted_at": "2026-12-17T22:22:12.306409+08:00",
+  "edition_id": "2026-12-18-0930",
+  "edition_url": "https://flyspacesky.github.io/taoyuan-rental-digest/archive/2026-12-18-0930.html",
+  "generated_at": "2026-12-18T09:36:57.823004+08:00",
+  "accepted_at": "2026-12-18T09:47:11.547136+08:00",
   "status": "accepted",
   "http_status": 200,
-  "request_id": "b84b967d-76f6-4f3a-adca-6594c7a449f1",
+  "request_id": "906cb276-df5e-4447-a051-4160dce251d2",
   "accepted_request_id": "",
-  "delivery_slot": "2026-12-17T22:00+08:00",
-  "retry_key": "1b92061d-8f74-5bb6-93b3-90b6c3887a9a",
-  "item_count": 276,
+  "delivery_slot": "2026-12-18T09:30+08:00",
+  "retry_key": "54d1a3e1-df98-5c1d-9719-848852b5efd7",
+  "item_count": 277,
   "item_keys": [
     "591:10613524",
     "591:18149716",
@@ -174,7 +174,6 @@
     "591:22486921",
     "591:22487073",
     "591:22487171",
-    "591:22487599",
     "591:22488218",
     "591:22489247",
     "591:22489525",
@@ -261,6 +260,7 @@
     "591:22533590",
     "591:22534092",
     "591:22534424",
+    "591:22535936",
     "rakuya:00981b36606611d",
     "rakuya:00e60c36622314a",
     "rakuya:01ddab36578860b",
@@ -286,8 +286,9 @@
     "yungching:2433428",
     "yungching:2433551",
     "yungching:2434265",
-    "yungching:2434550"
+    "yungching:2434550",
+    "yungching:2434638"
   ],
-  "github_run_id": "50074370853",
+  "github_run_id": "50202456726",
   "github_run_attempt": "1"
 }
